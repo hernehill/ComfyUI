@@ -1,6 +1,6 @@
 name = 'comfyui'
 
-version = '0.45.5.hh.1.0.0'
+version = '0.48.2.hh.1.0.0'
 
 authors = [
     'ComfyUI',
