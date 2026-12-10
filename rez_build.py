@@ -20,6 +20,7 @@ DIRECTORY_LIST = [
     "alembic_db",
     "api_server",
     "app",
+    "bin",
     "blueprints",
     "comfy",
     "comfy_api",
