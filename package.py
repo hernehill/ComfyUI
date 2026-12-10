@@ -49,6 +49,7 @@ requires = [
     "comfy_aimdo-0.6.0",
     "comfy_kitchen-0.2.41",  # not available for Python 3.9
     "comfy_angle",
+    "cuda"
 ]
 
 private_build_requires = [
@@ -61,7 +62,7 @@ variants = [
 
 def commands():
     env.REZ_COMFYUI_ROOT = '{root}'
-    # env.PATH.append('{root}/bin')
+    env.PATH.append('{root}/bin')
     env.PYTHONPATH.append('{root}')
 
 

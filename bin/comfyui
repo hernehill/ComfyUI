@@ -1,0 +1,15 @@
+#!/usr/bin/bash
+
+# --------------------------------------------------------------
+# Complete the path below to point to your Python script.
+#
+# Replace 'python' with 'mayapy'/'hython'/'nuke -t'/'nukex -t' if your Python script
+# needs to be executed within these interpreters.
+#
+# The last bit ("$@") in the line below exists to allow users
+# to pass command line arguments, which in turn, will be
+# passed to your Python script.
+# --------------------------------------------------------------
+
+python ${REZ_COMFYUI_ROOT}/main.py --auto-launch "$@"
+
